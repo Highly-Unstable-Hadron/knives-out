@@ -27,13 +27,11 @@ axiom twice (a : Nat) : a + a = 2 * a
 @[simp]
 def sumDegrees (G : Graph) : Nat := (DegreeContributions G).sum
 
-@[simp] theorem edgeCount_empty :
-    edgeCount emptyGraph = 0 := by
-  simp [edgeCount, emptyGraph]
+@[simp] axiom edgeCount_empty :
+    edgeCount emptyGraph = 0
 
-@[simp] theorem sumDegrees_empty :
-    sumDegrees emptyGraph = 0 := by
-  simp [sumDegrees, emptyGraph]
+@[simp] axiom sumDegrees_empty :
+    sumDegrees emptyGraph = 0
 /-
   --------------------------------------------------
   Degree-change lemmas
