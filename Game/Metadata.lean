@@ -4,7 +4,7 @@ import Game.Doc.Tactics
 import Game.Doc.Misc
 -- import Mathlib.Tactic.Common
 import Game.Common.GraphDefs
-import Game.Common.GraphParity
+-- import Game.Common.GraphParity
 -- import Game.Common.GraphColouring
 import Game.Common.AlgebraDefs
 import Game.Common.NTDefs

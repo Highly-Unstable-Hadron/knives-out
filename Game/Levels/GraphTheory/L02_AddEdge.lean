@@ -14,39 +14,36 @@ Use the helper lemma.
 "
 
 Statement
-  (G : Graph) (e : Edge) (h : e ∉ G.E) :
-  sumDegrees (addEdge G e) = sumDegrees G + 2 := by
+  (G : ConnectedGraph) (e : Edge) (h : e ∉ G.E) :
+  sumDegrees (addBridge G e) = sumDegrees G + 2 := by
   Hint "Check your unlocked theorems"
-  rw [sumDegrees_addEdge G e h]
+  rw [sumDegrees_addBridge h]
 
 Conclusion ":)"
 
 /--
 ```
-def degree (G : Graph) (v : Nat) : Nat := (G.E.filter (fun e => incident v e)).card
+def degree (G : ConnectedGraph) (v : Nat) : Nat := (G.E.filter (fun e => incident v e)).card
 ```
 `degree G v` where `G` is a graph and `v` is a vertex gives you the number of edges which have `v` as one of their endpoints.
 -/
 DefinitionDoc Game.Common.GraphDefs.degree as "degree" in "GraphTheory"
 /--
 ```
-def sumDegrees (G : Graph) : Nat := G.V.sum (fun v => degree G v)
-```
-The sum of the degrees of all the vertices in the graph. See definition of `degree` for more.
--/
-DefinitionDoc Game.Common.GraphDefs.sumDegrees as "sumDegrees" in "GraphTheory"
-/--
-```
-structure Graph where
+structure ConnectedGraph where
   V : Finset Nat
   E : Finset Edge
+  faceCount : Nat
 ```
 A graph is a set of vertices V (each vertex represented as a natural number) and a set of edges E
 (each edge represented by an ordered pair `(a, b)` where `a != b`. See the definition of Edge for more info)
 
+A connected graph is a graph where all there exists a path between every pair of vertices. We only deal
+with connected graphs in this world.
+
 For a graph `G`, you can access its vertex set so: `G.V`, and its edge set so: `G.E`.
 -/
-DefinitionDoc Game.Common.GraphDefs.Graph as "Graph"  in "GraphTheory"
+DefinitionDoc Game.Common.GraphDefs.ConnectedGraph as "ConnectedGraph" in "GraphTheory"
 /--
 ```
 structure Edge where
@@ -60,20 +57,23 @@ Edges are ordered pairs of natural numbers `(fst, snd)` where `fst != snd`.
 DefinitionDoc Game.Common.GraphDefs.Edge as "Edge" in "GraphTheory"
 /--
 ```
-sumDegrees_addEdge (G : Graph) (e : Edge) (h : e ∉ G.E) : sumDegrees (addEdge G e)  = sumDegrees G + 2
+axiom sumDegrees_addBridge {G : ConnectedGraph} {e : Edge}
+  (h : e ∉ G.E) :
+  sumDegrees (addBridge G e) = sumDegrees G + 2
 ```
-Adding one new edge increases the total degree sum by 2.
+Adding one new edge (from the preexisting graph to a new vertex) increases the total degree sum by 2.
 
 ## Important:
-Doing just `rw [sumDegrees_addEdge]` forces you to prove `e ∉ G.E` later as that assumption is an argument
-for `sumDegrees_addEdge`. If you already have `h : e ∉ G.E` as a hypothesis, you can directly try
-`rw [sumDegrees_addEdge G e h]`. Providing all the arguments here means you don't have prove
+Doing just `rw [sumDegrees_addBridge]` forces you to prove `e ∉ G.E` later as that assumption is an argument
+for `sumDegrees_addBridge`. If you already have `h : e ∉ G.E` as a hypothesis, you can directly try
+`rw [sumDegrees_addBridge G e h]`. Providing all the arguments here means you don't have prove
 separately `e ∉ G.E` later.
 -/
-TheoremDoc GraphTheoryGame.sumDegrees_addEdge as "sumDegrees_addEdge" in "GraphTheory"
+TheoremDoc GraphTheoryGame.sumDegrees_addBridge as "sumDegrees_addBridge" in "GraphTheory"
 
 NewTactic rw nth_rewrite exact
-NewDefinition Game.Common.GraphDefs.degree Game.Common.GraphDefs.sumDegrees Game.Common.GraphDefs.Graph Game.Common.GraphDefs.Edge
-NewTheorem GraphTheoryGame.sumDegrees_addEdge
+NewDefinition Game.Common.GraphDefs.degree Game.Common.GraphDefs.Graph Game.Common.GraphDefs.Edge
+  Game.Common.GraphDefs.addBridge
+NewTheorem GraphTheoryGame.sumDegrees_addBridge
 
 end GraphTheoryGame
