@@ -20,7 +20,8 @@ def Polynomial (n x : Nat) :=
 Given a degree `n` and an input `x`, this computes the polynomial `x^n + x^(n-1) + .. + x^0`.
 The coefficients of each term is just `1`.
 
-You might think that `induction` on `n` is necessary, but it isn't ;)
+There are two possible proofs for this level, one with induction and one without. Check out your theorems
+and see what feels easier.
 
 This should be useful practise for the summations we will deal with in Algebra World. Check out the
 `simp_rw` tacic.
@@ -72,7 +73,19 @@ Statement
   have ha (n : Nat) := congr_pow a b m n h
   simp_rw [ha]
 
-NewTheorem NumberTheory.mod_sum
+  -- rw [Congruent] at *
+  -- repeat rw [Polynomial]
+  -- induction n with
+  -- | zero =>
+  --   change a^0 % m = b ^ 0 % m
+  --   change 1 % m = 1 % m
+  --   rfl
+  -- | succ n hn =>
+  --   rw [sum_extension, mod_add]
+  --   nth_rewrite 2 [sum_extension, mod_add]
+  --   rw [congr_pow a b m (n + 1) h, hn]
+
+NewTheorem NumberTheory.mod_sum Algebra.sum_extension
 NewDefinition Game.Common.NTDefs.Polynomial
 NewTactic simp_rw «have»
 

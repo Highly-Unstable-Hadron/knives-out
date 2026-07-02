@@ -1,5 +1,5 @@
 import Game.Metadata
-import Game.Levels.L04_EvenDegreeSum
+import Game.Levels.GraphTheory.L04_EvenDegreeSum
 
 World "GraphTheory"
 

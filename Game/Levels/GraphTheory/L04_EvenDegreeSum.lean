@@ -1,5 +1,5 @@
 import Game.Metadata
-import Game.Levels.L03_Handshake
+import Game.Levels.GraphTheory.L03_Handshake
 
 World "GraphTheory"
 
