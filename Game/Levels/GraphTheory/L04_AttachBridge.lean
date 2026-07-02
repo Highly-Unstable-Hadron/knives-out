@@ -108,7 +108,7 @@ theorem bridge_preserves_euler
 The Euler characteristic is an invariant upon adding an edge to a new vertex from the preexisting
 graph.  See `eulerCharacteristic`.
 -/
-TheoremDoc bridge_preserves_euler as "bridge_preserves_euler" in "GraphTheory"
+TheoremDoc GraphTheoryGame.bridge_preserves_euler as "bridge_preserves_euler" in "GraphTheory"
 
 Statement bridge_preserves_euler
   (G : ConnectedGraph)

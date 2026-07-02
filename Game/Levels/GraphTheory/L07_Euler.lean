@@ -39,6 +39,7 @@ Statement euler_formula
   (G : ConnectedGraph) :
   eulerCharacteristic G = 2 := by
   Hint "Use `induction G using graph_induction`."
+  rw [eulerCharacteristic]
   induction G using graph_induction with
   | empty =>
     change 1 - 0 + 1 = 2
