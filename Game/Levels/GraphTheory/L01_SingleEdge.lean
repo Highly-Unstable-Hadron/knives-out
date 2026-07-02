@@ -37,7 +37,7 @@ def oneEdgeGraph : ConnectedGraph :=
 
 /--
 ```
-def sumDegrees (G : Graph) : Nat := G.V.sum (fun v => degree G v)
+def sumDegrees (G : ConnectedGraph) : Nat := (DegreeContributions G).sum
 ```
 The sum of the degrees of all the vertices in the graph. See definition of `degree` for more.
 -/

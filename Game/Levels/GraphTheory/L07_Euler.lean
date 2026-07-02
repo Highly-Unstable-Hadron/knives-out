@@ -1,0 +1,68 @@
+import Game.Metadata
+
+World "GraphTheory"
+
+Level 7
+
+Title "Euler's Formula"
+
+namespace GraphTheory
+
+Introduction "
+Congratulations! Everything is now in place to prove one of the oldest and most beautiful theorems in graph theory.
+
+For every connected planar graph,
+
+χ = V − E + F = 2,
+
+where
+
+• `V` is the number of vertices,
+• `E` is the number of edges,
+• `F` is the number of faces.
+
+This remarkable identity was first discovered by Leonhard Euler in the 18th century and is one of the
+cornerstones of graph theory and topology.
+
+The proof is surprisingly short: simply perform graph induction, and use the two preservation lemmas
+you proved in the previous levels.
+
+The arithmetic in the inductive cases is routine—the real idea is choosing the correct invariant.
+"
+
+/--
+Euler's Formula states that every connected planar graph has Euler characteristic `2`.
+-/
+TheoremDoc GraphTheoryGame.euler_formula as "euler_formula" in "Graph Theory"
+
+Statement euler_formula
+  (G : ConnectedGraph) :
+  eulerCharacteristic G = 2 := by
+  Hint "Use `induction G using graph_induction`."
+  induction G using graph_induction with
+  | empty =>
+    change 1 - 0 + 1 = 2
+    simp
+  | hBridge G e no ih =>
+    rw [vertexCount_addBridge, edgeCount_addBridge, faceCount_addBridge]
+    rw [← ih]
+    simp
+    exact no
+  | hSplit G e no ih =>
+    rw [vertexCount_splitFace, edgeCount_splitFace, faceCount_splitFace]
+    rw [← ih, neg_dist, ← Nat.add_assoc, sub_x_add]
+    exact no
+
+-- NewTheorem
+--   GraphTheoryGame.eulerCharacteristic
+--   GraphTheoryGame.vertexCount_addBridge
+--   GraphTheoryGame.edgeCount_addBridge
+--   GraphTheoryGame.faceCount_addBridge
+--   GraphTheoryGame.vertexCount_splitFace
+--   GraphTheoryGame.edgeCount_splitFace
+--   GraphTheoryGame.faceCount_splitFace
+--   GraphTheoryGame.graph_induction
+--   GraphTheoryGame.neg_dist
+--   GraphTheoryGame.sub_x_add
+
+end GraphTheory

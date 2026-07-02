@@ -84,9 +84,12 @@ axiom graph_induction
   :
   P G
 
-axiom add_x_sub (y a x : Nat) : y - a + x + a = y + x
-axiom neg_dist(a b c : Nat) : a - (b + c) = a - b - c
-
+axiom sub_x_add (y a x : Nat) : y - a + x + a = y + x
+axiom add_x_sub (y a x : Nat) : y + a - x - a = y - x
+axiom neg_dist (a b c : Nat) : a - (b + c) = a - b - c
 axiom twice (a : Nat) : a + a = 2*a
+
+def eulerCharacteristic (G : ConnectedGraph) : Nat :=
+  vertexCount G - edgeCount G + G.faceCount
 
 end GraphTheoryGame

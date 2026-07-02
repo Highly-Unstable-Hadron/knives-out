@@ -16,7 +16,7 @@ Use this fact to show that the number of odd-degree vertices is even.
 "
 
 Statement
-  (G : Graph) :
+  (G : ConnectedGraph) :
   Even (oddDegreeCount G) := by
   Hint "Use the `handshake_lemma` you proved last level"
   have f1 := even_sum_even_odds (DegreeContributions G) even_degree_sum
@@ -40,7 +40,7 @@ def oddDegreeCount (G : Graph) : Nat := (OddDegreeContributions G).card
 ```
 `oddDegreeCount G` gives you the number of vertices in the graph with odd degree.
 -/
-DefinitionDoc Game.Common.GraphParity.oddDegreeCount as "oddDegreeCount" in "GraphTheory"
+DefinitionDoc Game.Common.GraphDefs.oddDegreeCount as "oddDegreeCount" in "GraphTheory"
 /--
 ```
 -- multiset of degrees of each vertex
@@ -51,7 +51,7 @@ def evenDegreeCount (G : Graph) : Nat := (EvenDegreeContributions G).card
 ```
 `evenDegreeCount G` gives you the number of vertices in the graph with even degree.
 -/
-DefinitionDoc Game.Common.GraphParity.evenDegreeCount as "evenDegreeCount" in "GraphTheory"
+DefinitionDoc Game.Common.GraphDefs.evenDegreeCount as "evenDegreeCount" in "GraphTheory"
 /--
 ```
 -- multiset of degrees of each vertex
@@ -61,7 +61,7 @@ def EvenDegreeContributions (G : Graph) := (DegreeContributions G).filter (fun x
 `EvenDegreeContributions G` returns a multiset (a set with possibly repeated elements) containing
 the degrees of the vertices in the graph `G` whose degree is even, i.e. `{ ∀ v ∈ G.V, (degree v) if Even (degree v) }`
 -/
-DefinitionDoc Game.Common.GraphParity.EvenDegreeContributions as "EvenDegreeContributions" in "GraphTheory"
+DefinitionDoc Game.Common.GraphDefs.EvenDegreeContributions as "EvenDegreeContributions" in "GraphTheory"
 /--
 ```
 -- multiset of degrees of each vertex
@@ -71,7 +71,7 @@ def OddDegreeContributions (G : Graph) := (DegreeContributions G).filter (fun x 
 `OddDegreeContributions G` returns a multiset (a set with possibly repeated elements) containing
 the degrees of the vertices in the graph `G` whose degree is odd, i.e. `{ ∀ v ∈ G.V, (degree v) if Odd (degree v) }`
 -/
-DefinitionDoc Game.Common.GraphParity.OddDegreeContributions as "OddDegreeContributions" in "GraphTheory"
+DefinitionDoc Game.Common.GraphDefs.OddDegreeContributions as "OddDegreeContributions" in "GraphTheory"
 /--
 ```
 -- if the sum of a sequence of numbers is even, the number of odd numbers in the sequence must be even
@@ -82,8 +82,8 @@ axiom even_sum_even_odds (A : Multiset Nat) (hA : Even (A.sum)) : Even (A.filter
 -/
 TheoremDoc GraphTheoryGame.even_sum_even_odds as "even_sum_even_odds" in "Misc"
 
-NewDefinition Mathlib.Algebra.Group.Odd Game.Common.GraphParity.oddDegreeCount Game.Common.GraphParity.evenDegreeCount
-  Game.Common.GraphParity.OddDegreeContributions Game.Common.GraphParity.EvenDegreeContributions
+NewDefinition Mathlib.Algebra.Group.Odd Game.Common.GraphDefs.oddDegreeCount Game.Common.GraphDefs.evenDegreeCount
+  Game.Common.GraphDefs.OddDegreeContributions Game.Common.GraphDefs.EvenDegreeContributions
 NewTheorem GraphTheoryGame.even_sum_even_odds
 
 end GraphTheoryGame

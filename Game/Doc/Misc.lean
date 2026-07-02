@@ -37,3 +37,48 @@ using this theorem.
 
 -/
 TheoremDoc Algebra.sum_extension as "sum_extension" in "Misc"
+
+/--
+```
+Nat.add_comm : a + b = b + a
+```
+
+Addition is commutative.
+-/
+TheoremDoc Nat.add_comm as "Nat.add_comm" in "Misc"
+
+/--
+```
+Nat.add_assoc : (a + b) + c = a + (b + c)
+```
+
+Addition is associative.
+-/
+TheoremDoc Nat.add_assoc as "Nat.add_assoc" in "Misc"
+
+/--
+```
+Nat.mul_comm : a * b = b * a
+```
+
+Multiplication is commutative.
+-/
+TheoremDoc Nat.mul_comm as "Nat.mul_comm" in "Misc"
+
+/--
+```
+Nat.mul_add : a * (b + c) = a * b + a * c
+```
+
+Multiplication distributes over addition from the left.
+-/
+TheoremDoc Nat.mul_add as "Nat.mul_add" in "Misc"
+
+/--
+```
+Nat.add_mul : (a + b) * c = a * c + b * c
+```
+
+Multiplication distributes over addition from the right.
+-/
+TheoremDoc Nat.add_mul as "Nat.add_mul" in "Misc"

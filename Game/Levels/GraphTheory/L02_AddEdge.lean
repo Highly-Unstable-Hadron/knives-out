@@ -70,9 +70,44 @@ for `sumDegrees_addBridge`. If you already have `h : e ∉ G.E` as a hypothesis,
 separately `e ∉ G.E` later.
 -/
 TheoremDoc GraphTheoryGame.sumDegrees_addBridge as "sumDegrees_addBridge" in "GraphTheory"
+/--
+```
+def addBridge (G : ConnectedGraph) (e : Edge) : ConnectedGraph :=
+{
+  V := insert e.snd G.V
+  E := insert e G.E
+  faceCount := G.faceCount
+}
+```
 
-NewTactic rw nth_rewrite exact
-NewDefinition Game.Common.GraphDefs.degree Game.Common.GraphDefs.Graph Game.Common.GraphDefs.Edge
+Adds a **bridge** connecting a new vertex to the existing graph.
+
+This operation inserts one new edge and one new vertex, but **does not** create any new faces.
+
+Intuitively,
+
+```
+Before:            After:
+
++--------+         +--------+
+|        |         |        |
+|        |    →    |        |----•
+|        |         |        |
++--------+         +--------+
+```
+
+The new edge attaches a fresh leaf to the graph, so no cycles (and therefore no new faces) are created.
+
+See also:
+
+* `vertexCount_addBridge`
+* `edgeCount_addBridge`
+* `faceCount_addBridge`
+-/
+DefinitionDoc Game.Common.GraphDefs.addBridge as "addBridge" in "Graph Theory"
+
+NewTactic rw nth_rewrite exact apply
+NewDefinition Game.Common.GraphDefs.degree Game.Common.GraphDefs.ConnectedGraph Game.Common.GraphDefs.Edge
   Game.Common.GraphDefs.addBridge
 NewTheorem GraphTheoryGame.sumDegrees_addBridge
 

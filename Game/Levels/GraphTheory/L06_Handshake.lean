@@ -2,7 +2,7 @@ import Game.Metadata
 
 World "GraphTheory"
 
-Level 3
+Level 6
 
 Title "Handshake Lemma"
 
@@ -48,40 +48,7 @@ Statement (G : ConnectedGraph) :
       rw [sumDegrees_splitFace hnotin, ih, edgeCount_splitFace hnotin]
       rw [Nat.mul_add]
 
-/--
-`edgeCount G` gives you the number of edges in graph G.
--/
-DefinitionDoc Game.Common.GraphDefs.edgeCount as "edgeCount" in "GraphTheory"
-/--
-```
-axiom edgeCount_addBridge {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : edgeCount (addBridge G e) = edgeCount G + 1
-```
 
-`edgeCount_addBridge` is states that adding an edge to a graph increases its `edgeCount` (number of edges in the graph) by 1.
-Doing `addBridge` also necessarily increases `vertexCount` by 1.
-
-## Important:
-Doing just `rw [edgeCount_addBridge]` forces you to prove `e ∉ G.E` later as that assumption is an argument
-for `edgeCount_addBridge`. If you already have `h : e ∉ G.E` as a hypothesis, you can directly try
-`rw [edgeCount_addBridge G e h]`. Providing all the arguments here means you don't have prove
-separately `e ∉ G.E` later.
--/
-TheoremDoc GraphTheoryGame.edgeCount_addBridge as "edgeCount_addBridge" in "GraphTheory"
-/--
-```
-axiom edgeCount_splitFace {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : edgeCount (splitFace G e) = edgeCount G + 1
-```
-
-`edgeCount_splitFace` is states that adding an edge to a graph increases its `edgeCount` (number of edges in the graph) by 1.
-Doing `addBridge` also necessarily increases `vertexCount` by 1.
-
-## Important:
-Doing just `rw [edgeCount_splitFace]` forces you to prove `e ∉ G.E` later as that assumption is an argument
-for `edgeCount_splitFace`. If you already have `h : e ∉ G.E` as a hypothesis, you can directly try
-`rw [edgeCount_splitFace G e h]`. Providing all the arguments here means you don't have prove
-separately `e ∉ G.E` later.
--/
-TheoremDoc GraphTheoryGame.edgeCount_splitFace as "edgeCount_splitFace" in "GraphTheory"
 /--
 Helps you induct on graphs, one edge at a time. Use with the `induction` tactic as follows:
 ## Usage:
@@ -121,11 +88,8 @@ separately `e ∉ G.E` later.
 -/
 TheoremDoc GraphTheoryGame.sumDegrees_splitFace as "sumDegrees_splitFace" in "GraphTheory"
 
-NewTactic ring_nf intro induction apply
-NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.edgeCount_addBridge
-    GraphTheoryGame.edgeCount_splitFace GraphTheoryGame.sumDegrees_splitFace
-    Nat.mul_comm Nat.mul_add Nat.add_mul Nat.add_comm Nat.add_assoc
-NewDefinition Game.Common.GraphDefs.edgeCount Game.Common.GraphDefs.vertexCount
-    Game.Common.GraphDefs.emptyGraph Game.Common.GraphDefs.splitFace
+NewTactic ring_nf intro induction
+NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.sumDegrees_splitFace
+    Nat.mul_comm Nat.mul_add Nat.add_mul
 
 end GraphTheoryGame
