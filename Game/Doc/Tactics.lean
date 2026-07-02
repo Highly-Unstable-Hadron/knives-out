@@ -149,7 +149,7 @@ statement itself, not the proof.
 If `h : P = Q` is its proof, then `rw [h]` will work.
 
 Pro tip 1: If `h : A = B` and you want to change
-`B`s to `A`s instead, try `rw ←h` (get the arrow with `\\l` and
+`B`s to `A`s instead, try `rw [←h]` (get the arrow with `\\l` and
 note that this is a small letter L, not a number 1).
 
 ### Example:
@@ -172,8 +172,7 @@ will change the goal into `succ x = succ (y + y)`, and then
 
 `rw [h]`
 
-will change the goal into `succ (y + y) = succ (y + y)`, which
-can be solved with `rfl`.
+will change the goal into `succ (y + y) = succ (y + y)`, and then completes the proof.
 
 ### Example:
 
@@ -192,3 +191,35 @@ Goal:
 then `rw [h1] at h2` will turn `h2` into `h2 : 2 * y = y + 3`.
 -/
 TacticDoc rw
+
+/--
+_credits: github.com/leanprover-community/NNG4_
+## Summary
+
+`rfl` proves goals of the form `X = X`.
+
+## Details
+
+The `rfl` tactic will close any goal of the form `A = B`
+where `A` and `B` are *exactly the same thing*.
+
+## Example:
+If it looks like this in the top right hand box:
+```
+Objects:
+  a b c d : ℕ
+Goal:
+  (a + b) * (c + d) = (a + b) * (c + d)
+```
+
+then `rfl` will close the goal and solve the level.
+
+## Game modifications
+`rfl` in this game is weakened.
+
+The real `rfl` could also proof goals of the form `A = B` where the
+two sides are not *exactly identical* but merely
+*\"definitionally equal\"*. That means the real `rfl`
+could prove things like `a + 0 = a`.
+-/
+TacticDoc rfl

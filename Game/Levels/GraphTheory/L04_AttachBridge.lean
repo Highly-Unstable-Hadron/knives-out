@@ -6,7 +6,7 @@ Level 4
 
 Title "Attaching a Bridge"
 
-namespace GraphTheory
+namespace GraphTheoryGame
 
 Introduction "
 In the previous level, we introduced the **Euler characteristic**
@@ -88,6 +88,14 @@ Distribute the negative sign over addition
 -/
 TheoremDoc GraphTheoryGame.neg_dist as "neg_dist" in "Misc"
 /--
+`edgeCount G` gives you the number of edges in graph G.
+-/
+DefinitionDoc Game.Common.GraphDefs.edgeCount as "edgeCount" in "GraphTheory"
+/--
+`vertexCount G` gives you the number of vertices in graph G.
+-/
+DefinitionDoc Game.Common.GraphDefs.vertexCount as "vertexCount" in "GraphTheory"
+/--
 ```
 theorem bridge_preserves_euler
   (G : ConnectedGraph)
@@ -101,14 +109,6 @@ The Euler characteristic is an invariant upon adding an edge to a new vertex fro
 graph.  See `eulerCharacteristic`.
 -/
 TheoremDoc bridge_preserves_euler as "bridge_preserves_euler" in "GraphTheory"
-/--
-`edgeCount G` gives you the number of edges in graph G.
--/
-DefinitionDoc Game.Common.GraphDefs.edgeCount as "edgeCount" in "GraphTheory"
-/--
-`vertexCount G` gives you the number of vertices in graph G.
--/
-DefinitionDoc Game.Common.GraphDefs.vertexCount as "vertexCount" in "GraphTheory"
 
 Statement bridge_preserves_euler
   (G : ConnectedGraph)
@@ -131,4 +131,4 @@ NewTheorem
   GraphTheoryGame.neg_dist
 NewDefinition Game.Common.GraphDefs.edgeCount Game.Common.GraphDefs.vertexCount
 
-end GraphTheory
+end GraphTheoryGame

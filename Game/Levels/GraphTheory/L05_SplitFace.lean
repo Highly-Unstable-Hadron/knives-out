@@ -6,7 +6,7 @@ Level 5
 
 Title "Splitting a Face"
 
-namespace GraphTheory
+namespace GraphTheoryGame
 
 Introduction "
 The second way to construct a connected planar graph is by **splitting a face**.
@@ -141,4 +141,4 @@ NewTheorem
   Nat.add_assoc Nat.add_comm
 NewDefinition Game.Common.GraphDefs.splitFace
 
-end GraphTheory
+end GraphTheoryGame

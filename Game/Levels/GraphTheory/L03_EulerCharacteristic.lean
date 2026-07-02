@@ -6,7 +6,7 @@ Level 3
 
 Title "Euler Characteristic"
 
-namespace GraphTheory
+namespace GraphTheoryGame
 
 Introduction "
 The famous Euler characteristic of a connected planar graph is defined as
@@ -75,4 +75,4 @@ Statement eulerCharacteristic_empty :
 
 NewDefinition Game.Common.GraphDefs.eulerCharacteristic Game.Common.GraphDefs.emptyGraph
 
-end GraphTheory
+end GraphTheoryGame

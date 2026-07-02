@@ -6,7 +6,7 @@ Level 7
 
 Title "Euler's Formula"
 
-namespace GraphTheory
+namespace GraphTheoryGame
 
 Introduction "
 Congratulations! Everything is now in place to prove one of the oldest and most beautiful theorems in graph theory.
@@ -65,4 +65,4 @@ Statement euler_formula
 --   GraphTheoryGame.neg_dist
 --   GraphTheoryGame.sub_x_add
 
-end GraphTheory
+end GraphTheoryGame
