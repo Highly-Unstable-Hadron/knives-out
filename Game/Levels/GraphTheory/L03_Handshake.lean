@@ -7,8 +7,8 @@ Level 3
 Title "Handshake Lemma"
 
 namespace GraphTheoryGame
-Introduction
-"
+
+Introduction "
 The total degree sum equals twice the number of edges.
 
 Prove it by induction on the number of edges.
@@ -67,7 +67,7 @@ TheoremDoc GraphTheoryGame.graph_induction as "graph_induction" in "GraphTheory"
 
 NewTactic ring_nf intro induction apply
 NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.edgeCount_addEdge Nat.mul_comm Nat.mul_add
-    Nat.add_mul Nat.add_comm Nat.comm_add Nat.add_assoc
+    Nat.add_mul Nat.add_comm Nat.add_assoc
 NewDefinition Game.Common.GraphDefs.edgeCount
 
 end GraphTheoryGame
