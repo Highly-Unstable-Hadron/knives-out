@@ -24,6 +24,16 @@ def evenDegreeCount (G : Graph) : Nat := (EvenDegreeContributions G).card
 axiom even_sum_even_odds (A : Multiset Nat) (hA : Even (A.sum)) : Even (A.filter (fun a => Odd a)).card
 axiom twice (a : Nat) : a + a = 2 * a
 
+@[simp]
+def sumDegrees (G : Graph) : Nat := (DegreeContributions G).sum
+
+@[simp] theorem edgeCount_empty :
+    edgeCount emptyGraph = 0 := by
+  simp [edgeCount, emptyGraph]
+
+@[simp] theorem sumDegrees_empty :
+    sumDegrees emptyGraph = 0 := by
+  simp [sumDegrees, emptyGraph]
 /-
   --------------------------------------------------
   Degree-change lemmas

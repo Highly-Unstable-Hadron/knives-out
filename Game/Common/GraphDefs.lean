@@ -26,10 +26,6 @@ def degree (G : Graph) (v : Nat) : Nat :=
   (G.E.filter (fun e => incident v e)).card
 
 @[simp]
-def sumDegrees (G : Graph) : Nat :=
-  G.V.sum (fun v => degree G v)
-
-@[simp]
 def edgeCount (G : Graph) : Nat :=
   G.E.card
 
@@ -50,13 +46,5 @@ def addEdge (G : Graph) (e : Edge) : Graph :=
   V := G.V,
   E := insert e G.E
 }
-
-@[simp] theorem edgeCount_empty :
-    edgeCount emptyGraph = 0 := by
-  simp [edgeCount, emptyGraph]
-
-@[simp] theorem sumDegrees_empty :
-    sumDegrees emptyGraph = 0 := by
-  simp [sumDegrees, emptyGraph]
 
 end GraphTheoryGame
