@@ -67,13 +67,6 @@ axiom vertexCount_splitFace : vertexCount (splitFace G e) = vertexCount G
 axiom faceCount_addBridge : (addBridge G e).faceCount = G.faceCount
 axiom faceCount_splitFace : (splitFace G e).faceCount = G.faceCount + 1
 
--- axiom graph_induction
---   (P : Graph → Prop) (G : Graph) (h0 : P emptyGraph)
---   (hstep :
---     ∀ G e,
---       e ∉ G.E →
---       P G →
---       P (addEdge G e)) : P G
 axiom graph_induction
   (P : ConnectedGraph → Prop)
   (G : ConnectedGraph)
