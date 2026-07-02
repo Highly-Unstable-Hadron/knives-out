@@ -22,6 +22,7 @@ def evenDegreeCount (G : Graph) : Nat := (EvenDegreeContributions G).card
 
 -- if the sum of a sequence of numbers is even, the number of odd numbers in the sequence must be even
 axiom even_sum_even_odds (A : Multiset Nat) (hA : Even (A.sum)) : Even (A.filter (fun a => Odd a)).card
+axiom twice (a : Nat) : a + a = 2 * a
 
 /-
   --------------------------------------------------
@@ -101,20 +102,6 @@ axiom graph_induction
   :
   P G
 
--- axiom graph_induction'
---   (n : Nat)
---   (P : Graph → Prop)
---   (G : Graph)
---   (h0 : P (isolatedGraph n))
---   (hstep :
---     ∀ G e,
---       e ∉ G.E →
---       P G →
---       P (addEdge G e))
---   :
---   P G
-
-
 @[simp]
 axiom edgeCount_addEdge
   (G : Graph)
@@ -123,23 +110,5 @@ axiom edgeCount_addEdge
   edgeCount (addEdge G e)
     =
   edgeCount G + 1
-
-theorem handshake_lemma (G : Graph) :
-  sumDegrees G
-    =
-  2 * edgeCount G := by
-  induction G using graph_induction with
-  | h0 =>
-      rw [sumDegrees, emptyGraph, edgeCount]
-      change 0 = 2 * 0
-      simp
-
-
-  | hstep G e hnotin ih =>
-      rw [sumDegrees_addEdge, ih]
-      rw [edgeCount_addEdge]
-      ring_nf
-      exact hnotin
-      exact hnotin
 
 end GraphTheoryGame

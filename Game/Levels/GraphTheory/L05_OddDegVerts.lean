@@ -1,9 +1,9 @@
 import Game.Metadata
-import Game.Common.GraphParity
+import Game.Levels.L04_EvenDegreeSum
 
 World "GraphTheory"
 
-Level 4
+Level 5
 
 Title "Odd-Degree Vertices Come In Pairs"
 namespace GraphTheoryGame
@@ -19,22 +19,11 @@ Statement
   (G : Graph) :
   Even (oddDegreeCount G) := by
   Hint "Use the `handshake_lemma` you proved last level"
-  have evensum : Even (sumDegrees G) := by
-    rw [Even]
-    use (edgeCount G)
-    rw [handshake_lemma]
-    ring_nf
-  have f1 := even_sum_even_odds (DegreeContributions G) evensum
+  have f1 := even_sum_even_odds (DegreeContributions G) even_degree_sum
   rw [oddDegreeCount, OddDegreeContributions]
   exact f1
 
 NewTactic «have» use
-/--
-`Even a` is literally `∃ k, k + k = a` (there exists some natural number `x` such that `x + x = a`).
-
-Use `rw [Even]` to expand it to this definition.
--/
-DefinitionDoc Mathlib.Algebra.Group.Even as "Even" in "Misc"
 /--
 `Odd a` is literally `∃ k, 2*k + 1 = a` (there exists some natural number `k` such that `2*k + 1 = a`).
 
@@ -85,15 +74,6 @@ the degrees of the vertices in the graph `G` whose degree is odd, i.e. `{ ∀ v 
 DefinitionDoc Game.Common.GraphParity.OddDegreeContributions as "OddDegreeContributions" in "GraphTheory"
 /--
 ```
--- multiset of degrees of each vertex
-def DegreeContributions (G : Graph) := (Multiset.map (degree G) G.V.val)
-```
-`DegreeContributions G` returns a multiset (a set with possibly repeated elements) containing
-the degrees of each vertex of the graph `G`, i.e. `{ ∀ v ∈ G.V, degree v }`
--/
-DefinitionDoc Game.Common.GraphParity.DegreeContributions as "DegreeContributions" in "GraphTheory"
-/--
-```
 -- if the sum of a sequence of numbers is even, the number of odd numbers in the sequence must be even
 axiom even_sum_even_odds (A : Multiset Nat) (hA : Even (A.sum)) : Even (A.filter (fun a => Odd a)).card
 ```
@@ -101,15 +81,9 @@ axiom even_sum_even_odds (A : Multiset Nat) (hA : Even (A.sum)) : Even (A.filter
 `∑ (a ∈ A)` is even.  The hypothesis that the sum of the elements of `A` is even is `hA`.
 -/
 TheoremDoc GraphTheoryGame.even_sum_even_odds as "even_sum_even_odds" in "Misc"
-/--
-The sum of the degrees of the vertices is twice the number of the edges in a graph.
-`theorem handshake_lemma (G : Graph) : sumDegrees G = 2 * edgeCount G`
--/
-TheoremDoc GraphTheoryGame.handshake_lemma as "handshake_lemma" in "GraphTheory"
 
-NewDefinition Mathlib.Algebra.Group.Even Mathlib.Algebra.Group.Odd Game.Common.GraphParity.oddDegreeCount Game.Common.GraphParity.evenDegreeCount
-  Game.Common.GraphParity.OddDegreeContributions Game.Common.GraphParity.EvenDegreeContributions Game.Common.GraphParity.DegreeContributions
-NewTheorem GraphTheoryGame.even_sum_even_odds GraphTheoryGame.handshake_lemma
-
+NewDefinition Mathlib.Algebra.Group.Odd Game.Common.GraphParity.oddDegreeCount Game.Common.GraphParity.evenDegreeCount
+  Game.Common.GraphParity.OddDegreeContributions Game.Common.GraphParity.EvenDegreeContributions
+NewTheorem GraphTheoryGame.even_sum_even_odds
 
 end GraphTheoryGame

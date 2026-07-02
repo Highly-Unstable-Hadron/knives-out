@@ -31,18 +31,11 @@ def Congruent (a b m : Nat) : Prop :=
 
 Two natural numbers are **congruent modulo** `m` if they have the same remainder when divided by `m`.
 
-You can unfold this definition either with
+You can unfold this definition with
 
 ```
 rw [Congruent]
 ```
-
-or simply
-
-```
-simp
-```
-since the definition is marked with `@[simp]`.
 -/
 DefinitionDoc Game.Common.NTDefs.Congruent as "Congruent" in "NumberTheory"
 
@@ -52,6 +45,6 @@ Statement
     rw [Congruent]
 
 NewDefinition Game.Common.NTDefs.Congruent
-NewTactic rw nth_rewrite change simp «repeat»
+NewTactic rw nth_rewrite change «repeat»
 
 end NumberTheory

@@ -50,7 +50,7 @@ Statement choose_nn (n : Nat) : choose n n = 1 := by
     apply choose_n0
   | succ n a =>
     rw [pascal_rule, a]
-    simp
+    simp  
     have h : n + 1 > n := by
       linarith
     rw [choose_k_gt_n h]

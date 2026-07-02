@@ -5,7 +5,6 @@ namespace NumberTheory
 open Nat
 
 /-- Congruence modulo `m`. -/
-@[simp]
 def Congruent (a b m : Nat) : Prop :=
   a % m = b % m
 
@@ -73,5 +72,21 @@ axiom mod_mul (a b m : Nat) : (a * b) % m = ((a % m) * (b % m)) % m
 --       simp
 --    | succ n ih =>
 --       rw [pow_succ a, pow_succ b, mod_mul (a^n), mod_mul (b^n), ih, h]
+
+def Polynomial (n x : Nat) := ∑ i ∈ Finset.range (n + 1), x^(i)
+
+axiom mod_sum (f : Nat -> Nat) (m n : Nat) :
+   (∑ i ∈ Finset.range (n+1), f i) % m = (∑ i ∈ Finset.range (n+1), (f i % m)) % m
+  -- := by
+  -- induction n with
+  -- | zero =>
+  --   change (f 0 % m) = (f 0 % m % m)
+  --   rw [mod_mod]
+  -- | succ n hn =>
+  --   rw [sum_extension]
+  --   nth_rewrite 2 [sum_extension]
+  --   rw [mod_add, hn]
+  --   nth_rewrite 2 [mod_add]
+  --   rw [mod_mod]
 
 end NumberTheory

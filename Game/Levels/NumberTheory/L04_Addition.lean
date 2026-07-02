@@ -42,7 +42,7 @@ Both computations produce the same remainder.
 TheoremDoc NumberTheory.mod_add as "mod_add" in "NumberTheory"
 -- TheoremDoc NumberTheory.mod_mul as "mod_mul" in "NumberTheory"
 
-Statement 
+Statement
   (a b c d m : Nat)
   (ha : Congruent a b m)
   (hb : Congruent c d m) :
@@ -53,6 +53,6 @@ Statement
     rw [ha, hb]
 
 NewTheorem NumberTheory.mod_add
-NewTactic exact apply rfl «have»
+NewTactic exact apply rfl «have» simp
 
 end NumberTheory

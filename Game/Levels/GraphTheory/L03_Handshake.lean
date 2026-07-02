@@ -14,7 +14,13 @@ The total degree sum equals twice the number of edges.
 Prove it by induction on the number of edges.
 "
 
-Statement
+/--
+The sum of the degrees of the vertices is twice the number of the edges in a graph.
+`theorem handshake_lemma (G : Graph) : sumDegrees G = 2 * edgeCount G`
+-/
+TheoremDoc GraphTheoryGame.handshake_lemma as "handshake_lemma" in "GraphTheory"
+
+Statement handshake_lemma
   (G : Graph) : sumDegrees G = 2 * edgeCount G := by
   induction G using graph_induction with
   | h0 =>
@@ -60,7 +66,8 @@ to prove the inductive case.
 TheoremDoc GraphTheoryGame.graph_induction as "graph_induction" in "GraphTheory"
 
 NewTactic ring_nf intro induction apply
-NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.edgeCount_addEdge
+NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.edgeCount_addEdge Nat.mul_comm Nat.mul_add
+    Nat.add_mul Nat.add_comm Nat.comm_add Nat.add_assoc
 NewDefinition Game.Common.GraphDefs.edgeCount
 
 end GraphTheoryGame
