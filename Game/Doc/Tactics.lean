@@ -106,6 +106,8 @@ Example:
 example : 0 + n = n := by
 simp
 ```
+
+You can also do `simp at h` to simplify at hypothesis `h`.
 -/
 TacticDoc simp
 
@@ -255,3 +257,42 @@ If your goal is `x + 1 = y + 1 → x = y` (the way Lean writes `x+1=y+1⟹x=y`) 
 give you a hypothesis `x+1=y+1` named `h`, and the goal will change to `x=y`.
 -/
 TacticDoc intro
+
+/--
+_credits: github.com/leanprover-community/NNG4_
+## Summary
+If `t : P → Q` is a proof that P⟹Q, and h : P is a proof of P, then apply t at h will change h to a proof of Q. The idea is that if you know P is true, then you can deduce from t that Q is true.
+
+If the goal is Q, then apply t will "argue backwards" and change the goal to P. The idea here is that if you want to prove Q, then by t it suffices to prove P, so you can reduce the goal to proving P.
+
+## Example:
+`succ_inj x y` is a proof that `succ x = succ y → x = y`.
+
+So if you have a hypothesis `h : succ (a + 37) = succ (b + 42)` then `apply succ_inj at h`
+will change h to `a + 37 = b + 42`. You could write `apply succ_inj (a + 37) (b + 42) at h` but Lean
+is smart enough to figure out the inputs to succ_inj.
+
+## Example
+If the goal is `a * b = 7`, then `apply succ_inj` will turn the goal into `succ (a * b) = succ 7`.
+-/
+TacticDoc apply
+
+/--
+## change
+
+The change tactic changes a goal to something definitionally equal to it. If the definition of X is Y,
+that is, `X := Y`, and the Goal is X, you can write `change Y` and the Goal will change to Y.
+You can also do this at a hypothesis; if you have a hypothesis `h : X`, you can write `change Y at h`,
+and h will change to `h : Y`.
+
+## Usage
+
+It's especially useful for algebraic simplification.
+Say you have a goal state of `a*0 = 0`.  You can do `change 0 = 0`.
+
+Or if you have `a^0 = 1`.  You can do `change 1 = 1`
+
+You can also use it to remove brackets from an expression.  Say you have `a + (b + c) = ...`
+Try `change a + b + c = ...`
+-/
+TacticDoc change
