@@ -57,4 +57,22 @@ NewTactic rfl change simp simp_rw
 NewDefinition Game.Common.AlgebraDefs.rowSum
 NewTheorem Algebra.rowSum_step
 
+Conclusion "
+## Thu 10:35
+
+Moksh:
+first
+
+Sahoo:
+use python
+
+Ramanujan:
+can we add one more axiom
+
+Euclid:
+why
+
+Ramanujan:
+1729 is prettier than 1728"
+
 end Algebra

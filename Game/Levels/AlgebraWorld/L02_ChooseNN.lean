@@ -50,10 +50,23 @@ Statement choose_nn (n : Nat) : choose n n = 1 := by
     apply choose_n0
   | succ n a =>
     rw [pascal_rule, a]
-    simp  
+    simp
     have h : n + 1 > n := by
       linarith
     rw [choose_k_gt_n h]
 
+Conclusion "
+## Thu 10:32
+### Group Chat — Foundations
+
+Euclid:
+Mathematics should be rebuilt on set theory.
+
+Tao:
+We're literally at a Lean conference.
+
+Euclid:
+Then Lean should use set theory.
+"
 
 end Algebra

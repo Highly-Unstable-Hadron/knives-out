@@ -74,9 +74,24 @@ Statement
 NewTheorem Algebra.pow_add Algebra.binExp_one Algebra.binExp_zero
 
 Conclusion "
-Congrats!  You have finished the Algebra world! :)
+## Thu 14:28
 
-Interestingly, most of the previous levels could have been proven trivially using the binomial
-theorem. Do you know how? "
+GitHub Repository Owner:
+Vasu
+
+Removed collaborators:
+Gauss,
+Euler,
+Ramanujan
+
+Reason:
+poor code quality
+
+Comments:
+
+Euler: wtf?
+Ramanujan: Screw all of you
+Gauss: peace
+"
 
 end Algebra

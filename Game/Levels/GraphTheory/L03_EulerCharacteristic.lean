@@ -15,8 +15,10 @@ The famous Euler characteristic of a connected planar graph is defined as
 
 where
 
-• V is the number of vertices,
-• E is the number of edges,
+• V is the number of vertices
+
+• E is the number of edges
+
 • F is the number of faces.
 
 Euler's Formula states that every connected planar graph satisfies
@@ -74,5 +76,16 @@ Statement eulerCharacteristic_empty :
   simp
 
 NewDefinition Game.Common.GraphDefs.eulerCharacteristic Game.Common.GraphDefs.emptyGraph
+
+Conclusion "
+## Fri 15:26
+### Diary
+I have begun feeling ill.
+My tongue is bleeding.
+Someone has tampered with my mouthwash.
+
+In other news, it looks like I'm going to win a Turing Award! Even the Fields Medal didn't make me
+feel this excited...if only I weren't feeling so sick right now.
+"
 
 end GraphTheoryGame

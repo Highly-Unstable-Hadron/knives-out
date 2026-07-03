@@ -93,4 +93,22 @@ NewTactic ring_nf intro induction
 NewTheorem GraphTheoryGame.graph_induction GraphTheoryGame.sumDegrees_splitFace
     Nat.mul_comm Nat.mul_add Nat.add_mul
 
+Conclusion "
+## Sat 5:41
+Terence Tao was brought dead to the hospital by Ramanujan and Moksh, an hour after violent spasms
+and screaming.
+
+## Sat 7:43
+Everyone reaches the hospital after hearing the news. All of them are in shock.
+
+Or is it just most of them?
+
+## Mon 11:23
+NSL is dead.
+
+## Mon 17:22
+Vasu is dead.
+
+What is happening??"
+
 end GraphTheoryGame

@@ -111,4 +111,23 @@ NewDefinition Game.Common.GraphDefs.degree Game.Common.GraphDefs.ConnectedGraph 
   Game.Common.GraphDefs.addBridge
 NewTheorem GraphTheoryGame.sumDegrees_addBridge
 
+Conclusion "
+## Fri 11:44
+### Email
+
+From: Turing Award Committee
+
+To: Terence Tao
+
+We are interested in recognizing your recent work on formalizing complexity theory in Lean...
+
+### Reply
+
+From: Terence Tao
+
+To: Turing Award Committee
+
+Thank you so much for this award, I'm deeply honored to...
+"
+
 end GraphTheoryGame

@@ -51,4 +51,18 @@ Statement
 NewTheorem Algebra.sum_extension
 NewDefinition Game.Common.AlgebraDefs.diagonalSum
 
+Conclusion "
+## Thu 10:41
+### Discord DMs
+
+Tao:
+Your Lean code doesn't compile. Get a better goddess to write your proofs.
+Also stop reading proofs off your tongue. It's disgusting.
+
+Ramanujan:
+Don't you dare
+
+_Tao is blocked_
+"
+
 end Algebra

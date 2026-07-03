@@ -142,4 +142,12 @@ NewTheorem
   Nat.add_assoc Nat.add_comm
 NewDefinition Game.Common.GraphDefs.splitFace
 
+Conclusion "
+## Fri 16:02
+### Git History
+
+Moksh: 47 signed commits in 8 hours
+"
+
+
 end GraphTheoryGame

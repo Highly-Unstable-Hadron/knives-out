@@ -42,4 +42,18 @@ NewTheorem Algebra.pascal_rule
 NewDefinition Game.Common.AlgebraDefs.choose
 NewTactic rw nth_rewrite exact «repeat» apply
 
+Conclusion "
+## Thu 08:10
+### Discord DM
+
+Tao:
+Need help with an APIO problem.
+
+NSL:
+Busy proving associativity.
+
+Tao:
+understandable
+"
+
 end Algebra

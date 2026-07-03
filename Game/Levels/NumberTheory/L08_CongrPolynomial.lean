@@ -64,6 +64,9 @@ axiom sum_extension (k : Nat) (f : Nat -> Nat) :
     = f k +
   ∑ i ∈ Finset.range k, f i
 
+/--
+HARD
+-/
 Statement
   (a b m n : Nat)
   (h : Congruent a b m) :
@@ -99,10 +102,11 @@ Conclusion "
 ### eBay Purchase History
 
 __Purchased:__
-Antique brass compass
-Industrial-strength mouthwash
-Lock-picking handbook
-48 whiteboard markers
+1. Antique brass compass
+2. Industrial-strength mouthwash
+3. Lock-picking handbook
+4. 48 whiteboard markers
+
 The mouthwash seller deleted their account twenty minutes later.
 "
 

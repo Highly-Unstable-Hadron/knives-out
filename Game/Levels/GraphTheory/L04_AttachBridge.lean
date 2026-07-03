@@ -132,4 +132,23 @@ NewTheorem
   GraphTheoryGame.neg_dist
 NewDefinition Game.Common.GraphDefs.edgeCount Game.Common.GraphDefs.vertexCount
 
+Conclusion "
+## Fri 15:41
+### Codeforces Contest Logs
+
+Aarjav:
+
+WA
+
+WA
+
+Hacked another contestant
+
+AC
+
+Hacked another contestant
+
+TLE
+"
+
 end GraphTheoryGame

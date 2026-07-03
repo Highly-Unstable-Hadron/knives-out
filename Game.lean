@@ -8,10 +8,10 @@ Title "Knives Out"
 
 Introduction
 "
-# Knives Out.
+# Knives Out
 ## _Round 2_
 
-It all ends here.
+Hell, it could be any one of them
 "
 
 -- Dependency Algebra → GraphTheory
@@ -22,6 +22,7 @@ Info "
 "
 
 Languages "en"
-CaptionShort ";)"
+CaptionShort "Knives Out Round 2"
+CoverImage "images/knivesout.png"
 
 MakeGame

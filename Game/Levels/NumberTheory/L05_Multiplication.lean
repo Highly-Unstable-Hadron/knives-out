@@ -44,6 +44,11 @@ Both computations produce the same remainder.
 -/
 TheoremDoc NumberTheory.mod_mul as "mod_mul" in "NumberTheory"
 
+TheoremDoc NumberTheory.congr_mul as "congr_mul" in "NumberTheory"
+
+/--
+EASY
+-/
 Statement congr_mul
   (a b c d m : Nat)
   (ha : Congruent a b m)

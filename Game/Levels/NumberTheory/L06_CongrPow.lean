@@ -49,6 +49,9 @@ If `a ≡ b mod m`, then `(a ^ n) ≡ (b ^ n) mod m` for all `n`.
 -/
 TheoremDoc NumberTheory.congr_pow as "congr_pow" in "NumberTheory"
 
+/--
+MEDIUM
+-/
 Statement congr_pow
   (a b m : Nat)
   (n : Nat)
@@ -79,9 +82,13 @@ NewTactic induction
 Conclusion "
 ## Tue 19:14
 ### Diary
+
 Someone entered my office.
+
 Nothing was stolen.
+
 Nothing was damaged.
+
 My copy of Concrete Mathematics had simply been rotated exactly ninety degrees.
 This is either an exceptionally committed prank,
 or someone is trying to find out how closely I pay attention.

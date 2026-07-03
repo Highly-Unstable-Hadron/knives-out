@@ -17,6 +17,9 @@ For example, `2*a + 5*b`, `a + b`, etc are linear combinations of `a` and `b`.
 Prove that if `a ≡ b [MOD m]`, then all linear combinations of `a` and `b` are congruent to each other.
 "
 
+/--
+EASY
+-/
 Statement
   (a b m x y x1 y1 : Nat)
   (h : Congruent a b m) :

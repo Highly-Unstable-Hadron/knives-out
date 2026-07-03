@@ -43,6 +43,11 @@ Both computations produce the same remainder.
 TheoremDoc NumberTheory.mod_add as "mod_add" in "NumberTheory"
 -- TheoremDoc NumberTheory.mod_mul as "mod_mul" in "NumberTheory"
 
+TheoremDoc NumberTheory.congr_add as "congr_add" in "NumberTheory"
+
+/--
+EASY
+-/
 Statement congr_add
   (a b c d m : Nat)
   (ha : Congruent a b m)
@@ -61,9 +66,12 @@ Conclusion "
 ### Diary
 
 Aarjav has become increasingly insufferable since hacking my Codeforces solution.
+
 He now begins every conversation with
 \"Skill issue.\"
+
 Yesterday I asked him to pass the salt.
+
 He replied, \"Should've optimized your reaching algorithm.\"
 "
 

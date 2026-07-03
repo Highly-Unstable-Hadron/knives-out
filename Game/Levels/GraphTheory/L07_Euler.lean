@@ -19,16 +19,13 @@ For every connected planar graph,
 where
 
 • `V` is the number of vertices,
+
 • `E` is the number of edges,
+
 • `F` is the number of faces.
 
 This remarkable identity was first discovered by Leonhard Euler in the 18th century and is one of the
 cornerstones of graph theory and topology.
-
-The proof is surprisingly short: simply perform graph induction, and use the two preservation lemmas
-you proved in the previous levels.
-
-The arithmetic in the inductive cases is routine—the real idea is choosing the correct invariant.
 "
 
 /--
@@ -65,6 +62,21 @@ Statement euler_formula
 --   GraphTheoryGame.faceCount_splitFace
 --   GraphTheoryGame.graph_induction
 --   GraphTheoryGame.neg_dist
---   GraphTheoryGame.sub_x_add
+--   GraphTheoryGame.
+
+Conclusion "
+## Tue 18:37
+### Recovered Laboratory Report
+Mercury concentration in Tao's mouthwash indicates contamination occurred at least 48 hours earlier.
+The poison was administered long before symptoms appeared.
+
+## Mon 10:27
+### Tao's Diary, Recovered by NSL
+
+I kept searching for who hated me.
+Wrong question.
+The correct question is:
+Who hated what I had become?
+"
 
 end GraphTheoryGame

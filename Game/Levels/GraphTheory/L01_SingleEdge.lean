@@ -56,4 +56,25 @@ Conclusion "That was easy, wasn't it"
 NewTactic simp change
 NewDefinition Game.Common.GraphDefs.sumDegrees
 
+Conclusion "
+## Fri 09:10
+### Diary
+
+Vasu and I attempted to group-solve an APIO problem.
+The discussion consisted entirely of:
+
+Vasu:
+\"Segment tree.\"
+
+Me:
+\"Why?\"
+
+Vasu:
+\"Segment tree.\"
+
+We solved the problem.
+
+I still don't know why.
+"
+
 end GraphTheoryGame

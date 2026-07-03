@@ -23,6 +23,11 @@ it follows that
 `a ≡ c [MOD m]`.
 "
 
+TheoremDoc NumberTheory.congr_trans as "congr_trans" in "NumberTheory"
+
+/--
+EASY
+-/
 Statement congr_trans
   (a b c m : Nat)
   (h1 : Congruent a b m)
@@ -44,7 +49,7 @@ Archimedes: Don't corrupt my circles with your algebra.
 
 NSL: Nobody wants to touch your circles.
 
-Security camera footage (09:42): Archimedes exits the hotel spa naked carrying only a compass.
+Security camera footage (09:42): Archimedes angrily exits the hotel spa naked carrying only a compass.
 "
 
 end NumberTheory

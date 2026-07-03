@@ -99,4 +99,19 @@ Statement vandermonde (m n r : Nat) :
 NewDefinition Game.Common.AlgebraDefs.vandermondeSum
 NewTheorem Algebra.vandermonde_step Algebra.sub_add_cancel Algebra.add_sub_add_cancel
 
+Conclusion "
+## Thu 10:49
+
+Tao:
+Euclid, no, for the last time, we're not formalising mathematics in set theory. We already
+decided that type theory is so much better.  I'm not even going to check your new pull request with
+those disgusting axioms.
+
+
+Euclid:
+The last person who insulted my life's work was smothered beneath a draft of the Elements.
+
+_Euclid left the group._
+"
+
 end Algebra
