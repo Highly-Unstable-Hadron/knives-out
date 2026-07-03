@@ -33,8 +33,8 @@ Statement congr_LC
   (a b m x y x1 y1 : Nat)
   (h : Congruent a b m) :
   Congruent
-    (x * a + y * b)
-    (x * a + y * b)
+    (x * a + y * a)
+    (x * b + y * b)
     m := by
   rw [Congruent] at *
   rw [mod_add]

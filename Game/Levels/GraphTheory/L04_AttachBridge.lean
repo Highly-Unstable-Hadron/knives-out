@@ -26,7 +26,7 @@ Show that these changes cancel out, so the Euler characteristic stays exactly th
 
 /--
 ```
-axiom vertexCount_addBridge :
+axiom vertexCount_addBridge (h : e ∉ G.E) :
 vertexCount (addBridge G e)
 =
 vertexCount G + 1
@@ -59,7 +59,7 @@ TheoremDoc GraphTheoryGame.edgeCount_addBridge as "edgeCount_addBridge" in "Grap
 
 /--
 ```
-axiom faceCount_addBridge :
+axiom faceCount_addBridge (h : e ∉ G.E) :
 (addBridge G e).faceCount
 =
 G.faceCount
@@ -118,9 +118,9 @@ Statement bridge_preserves_euler
     =
   eulerCharacteristic G := by
   rw [eulerCharacteristic]
-  rw [vertexCount_addBridge]
+  rw [vertexCount_addBridge h]
   rw [edgeCount_addBridge h]
-  rw [faceCount_addBridge]
+  rw [faceCount_addBridge h]
   rw [neg_dist, add_x_sub, eulerCharacteristic]
 
 NewTheorem

@@ -25,7 +25,7 @@ This finishes the two local ingredients needed for Euler's Formula.
 
 /--
 ```
-axiom vertexCount_splitFace :
+axiom vertexCount_splitFace (h : e ∉ G.E) :
   vertexCount (splitFace G e)
     =
   vertexCount G
@@ -58,7 +58,7 @@ TheoremDoc GraphTheoryGame.edgeCount_splitFace as "edgeCount_splitFace" in "Grap
 
 /--
 ```
-axiom faceCount_splitFace :
+axiom faceCount_splitFace (h : e ∉ G.E) :
   (splitFace G e).faceCount
     =
   G.faceCount + 1
@@ -126,9 +126,9 @@ Statement splitFace_preserves_euler
     =
   eulerCharacteristic G := by
   rw [eulerCharacteristic]
-  rw [vertexCount_splitFace]
+  rw [vertexCount_splitFace h]
   rw [edgeCount_splitFace h]
-  rw [faceCount_splitFace]
+  rw [faceCount_splitFace h]
   rw [← Nat.add_assoc]
   rw [neg_dist, sub_x_add]
   rw [eulerCharacteristic]

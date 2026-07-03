@@ -62,10 +62,10 @@ axiom sumDegrees_addBridge {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : sum
 axiom sumDegrees_splitFace {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : sumDegrees (splitFace G e) = sumDegrees G + 2
 axiom edgeCount_addBridge {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : edgeCount (addBridge G e) = edgeCount G + 1
 axiom edgeCount_splitFace {G : ConnectedGraph} {e : Edge} (h : e ∉ G.E) : edgeCount (splitFace G e) = edgeCount G + 1
-axiom vertexCount_addBridge : vertexCount (addBridge G e) = vertexCount G + 1
-axiom vertexCount_splitFace : vertexCount (splitFace G e) = vertexCount G
-axiom faceCount_addBridge : (addBridge G e).faceCount = G.faceCount
-axiom faceCount_splitFace : (splitFace G e).faceCount = G.faceCount + 1
+axiom vertexCount_addBridge (h : e ∉ G.E) : vertexCount (addBridge G e) = vertexCount G + 1
+axiom vertexCount_splitFace (h : e ∉ G.E) : vertexCount (splitFace G e) = vertexCount G
+axiom faceCount_addBridge (h : e ∉ G.E) : (addBridge G e).faceCount = G.faceCount
+axiom faceCount_splitFace (h : e ∉ G.E) : (splitFace G e).faceCount = G.faceCount + 1
 
 axiom graph_induction
   (P : ConnectedGraph → Prop)

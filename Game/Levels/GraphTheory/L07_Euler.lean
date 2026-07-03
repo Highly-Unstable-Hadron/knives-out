@@ -33,7 +33,7 @@ The arithmetic in the inductive cases is routine—the real idea is choosing the
 /--
 Euler's Formula states that every connected planar graph has Euler characteristic `2`.
 -/
-TheoremDoc GraphTheoryGame.euler_formula as "euler_formula" in "Graph Theory"
+TheoremDoc GraphTheoryGame.euler_formula as "euler_formula" in "GraphTheory"
 
 Statement euler_formula
   (G : ConnectedGraph) :
@@ -45,14 +45,14 @@ Statement euler_formula
     change 1 - 0 + 1 = 2
     simp
   | hBridge G e no ih =>
-    rw [vertexCount_addBridge, edgeCount_addBridge, faceCount_addBridge]
+    rw [vertexCount_addBridge no, edgeCount_addBridge no, faceCount_addBridge no]
     rw [← ih]
     simp
-    exact no
+    -- exact no
   | hSplit G e no ih =>
-    rw [vertexCount_splitFace, edgeCount_splitFace, faceCount_splitFace]
+    rw [vertexCount_splitFace no, edgeCount_splitFace no, faceCount_splitFace no]
     rw [← ih, neg_dist, ← Nat.add_assoc, sub_x_add]
-    exact no
+    -- exact no
 
 -- NewTheorem
 --   GraphTheoryGame.eulerCharacteristic

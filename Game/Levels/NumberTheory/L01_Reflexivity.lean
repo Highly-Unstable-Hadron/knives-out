@@ -24,7 +24,6 @@ Your first task is simply to prove that every number is congruent to itself.
 
 /--
 ```
-@[simp]
 def Congruent (a b m : Nat) : Prop :=
   a % m = b % m
 ```

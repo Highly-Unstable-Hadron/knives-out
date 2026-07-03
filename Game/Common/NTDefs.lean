@@ -16,7 +16,6 @@ axiom one_mod_x {a : Nat} : 1 % (a + 1) = 1
 axiom pow_succ (a : Nat) : a ^ (n + 1) = a ^ n * a
 
 axiom mod_mod (a m : Nat) : (a % m) % m = a % m
-
 axiom mod_add (a b m : Nat) : (a + b) % m = (a % m + b % m) % m
 axiom mod_mul (a b m : Nat) : (a * b) % m = ((a % m) * (b % m)) % m
 
