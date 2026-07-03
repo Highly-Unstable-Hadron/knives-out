@@ -59,6 +59,11 @@ Given a degree `n` and an input `x`, this computes the polynomial `x^n + x^(n-1)
 -/
 DefinitionDoc Game.Common.NTDefs.Polynomial as "Polynomial" in "NumberTheory"
 
+axiom sum_extension (k : Nat) (f : Nat -> Nat) :
+  ∑ i ∈ Finset.range (k + 1), f i
+    = f k +
+  ∑ i ∈ Finset.range k, f i
+
 Statement
   (a b m n : Nat)
   (h : Congruent a b m) :
