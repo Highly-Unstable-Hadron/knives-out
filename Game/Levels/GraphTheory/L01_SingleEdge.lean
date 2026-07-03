@@ -43,6 +43,9 @@ The sum of the degrees of all the vertices in the graph. See definition of `degr
 -/
 DefinitionDoc Game.Common.GraphDefs.sumDegrees as "sumDegrees" in "GraphTheory"
 
+/--
+EASY
+-/
 Statement : sumDegrees (oneEdgeGraph) = 2 := by
   Hint "Try `change`ing it to something equivalent (...wait doesn't this just say 1 + 1 = 2?)"
   -- rw [sumDegrees]

@@ -111,6 +111,9 @@ graph.  See `eulerCharacteristic`.
 -/
 TheoremDoc GraphTheoryGame.bridge_preserves_euler as "bridge_preserves_euler" in "GraphTheory"
 
+/--
+MEDIUM
+-/
 Statement bridge_preserves_euler
   (G : ConnectedGraph)
   (e : Edge)

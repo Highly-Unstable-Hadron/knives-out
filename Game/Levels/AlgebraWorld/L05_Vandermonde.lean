@@ -81,6 +81,9 @@ For non-negative integers m, n, and r where r ≤ m + n, the Vandermonde identit
 -/
 TheoremDoc Algebra.vandermonde as "vandermonde" in "Algebra"
 
+/--
+HARD
+-/
 Statement vandermonde (m n r : Nat) :
   vandermondeSum m n r
     =

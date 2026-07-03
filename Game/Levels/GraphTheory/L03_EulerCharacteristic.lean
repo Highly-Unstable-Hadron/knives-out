@@ -69,6 +69,9 @@ An empty graph with a single vertex and no edges.
 -/
 DefinitionDoc Game.Common.GraphDefs.emptyGraph as "emptyGraph" in "GraphTheory"
 
+/--
+EASY
+-/
 Statement eulerCharacteristic_empty :
   eulerCharacteristic emptyGraph = 2 := by
   rw [eulerCharacteristic]

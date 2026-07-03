@@ -85,6 +85,9 @@ See `binomialExpansion` for more
 -/
 TheoremDoc Algebra.binomial_prod as "binomial_prod" in "Algebra"
 
+/--
+MEDIUM
+-/
 Statement binomial_prod (x y : Int) (m n : Nat) :
   binomialExpansion x y m
   *

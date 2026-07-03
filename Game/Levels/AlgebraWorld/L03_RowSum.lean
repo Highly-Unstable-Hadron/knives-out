@@ -41,7 +41,7 @@ Sum of the (n + 1)-th row = 2 * (sum of the n-th row)
 TheoremDoc Algebra.rowSum_step as "rowSum_step" in "Algebra"
 
 /--
-Sum of the elements of the n-th row of the Pascal's triangle = 2^n
+MEDIUM
 -/
 Statement (n : Nat) : rowSum n = 2 ^ n := by
 induction n with

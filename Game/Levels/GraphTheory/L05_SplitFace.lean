@@ -119,6 +119,9 @@ Splitting a face preserves the Euler characteristic.
 -/
 TheoremDoc GraphTheoryGame.splitFace_preserves_euler as "splitFace_preserves_euler" in "GraphTheory"
 
+/--
+MEDIUM
+-/
 Statement splitFace_preserves_euler
   (G : ConnectedGraph)
   (e : Edge)

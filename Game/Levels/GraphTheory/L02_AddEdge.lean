@@ -13,6 +13,9 @@ We know what happens to the total degree sum when we add an edge.
 Use the helper lemma.
 "
 
+/--
+EASY
+-/
 Statement
   (G : ConnectedGraph) (e : Edge) (h : e ∉ G.E) :
   sumDegrees (addBridge G e) = sumDegrees G + 2 := by

@@ -33,6 +33,9 @@ Euler's Formula states that every connected planar graph has Euler characteristi
 -/
 TheoremDoc GraphTheoryGame.euler_formula as "euler_formula" in "GraphTheory"
 
+/--
+HARD
+-/
 Statement euler_formula
   (G : ConnectedGraph) :
   eulerCharacteristic G = 2 := by

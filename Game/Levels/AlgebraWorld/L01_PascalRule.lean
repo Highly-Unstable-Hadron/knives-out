@@ -34,6 +34,9 @@ Every entry is the sum of the two entries above it.
 -/
 TheoremDoc Algebra.pascal_rule as "pascal_rule" in "Algebra"
 
+/--
+EASY
+-/
 Statement
   (n k : Nat) : choose (n + 1) (k + 1) = choose n k + choose n (k + 1) := by
   exact pascal_rule n k

@@ -44,6 +44,9 @@ If you need to solve any trivial inequalities, like, say `0 < 1` or `k - 1 < k`,
 -/
 TheoremDoc Algebra.choose_nn as "choose_nn" in "Algebra"
 
+/--
+MEDIUM
+-/
 Statement choose_nn (n : Nat) : choose n n = 1 := by
   induction n with
   | zero =>

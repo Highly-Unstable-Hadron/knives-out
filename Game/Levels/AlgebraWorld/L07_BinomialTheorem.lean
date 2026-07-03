@@ -57,6 +57,9 @@ See `binomialExpansion`
 -/
 TheoremDoc Algebra.binomialTheorem as "binomialTheorem" in "Algebra"
 
+/--
+EASY
+-/
 Statement
   binomialTheorem
   (x y : Int)

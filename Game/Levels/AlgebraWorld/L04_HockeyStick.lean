@@ -31,7 +31,7 @@ DefinitionDoc Game.Common.AlgebraDefs.diagonalSum as "diagonalSum" in "Algebra"
 
 -- axiom choose_nn : choose n n = 1  -- level 2
 /--
-Hockey-stick theorem: ∑(k = r till k = n) choose k r = choose (n + 1) (r + 1)
+HARD
 -/
 Statement
   (n k : Nat) :

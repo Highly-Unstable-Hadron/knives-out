@@ -35,6 +35,9 @@ The sum of the degrees of the vertices is twice the number of the edges in a gra
 -/
 TheoremDoc GraphTheoryGame.handshake_lemma as "handshake_lemma" in "GraphTheory"
 
+/--
+HARD
+-/
 Statement (G : ConnectedGraph) :
     sumDegrees G = 2 * edgeCount G := by
   induction G using graph_induction with
