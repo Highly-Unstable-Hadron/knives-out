@@ -11,12 +11,10 @@ World "NumberTheory"
 Title "Number Theory"
 
 Introduction "
-# Level 0
 ## Mon 09:00
 ### Terence Tao's Diary
 Today marks the opening of FOLDS 2026 conference (_Formalization Of Large Deductive Systems)
 _).
-(Attached: conference photo containing every suspect.)
 We've assembled perhaps the strangest collection of mathematicians in history.
 
 Euclid believes computers are a passing fad.

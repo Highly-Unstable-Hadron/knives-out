@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.NumberTheory.L02_Symmetry
 
 World "NumberTheory"
 
@@ -22,7 +23,7 @@ it follows that
 `a ≡ c [MOD m]`.
 "
 
-Statement 
+Statement congr_trans
   (a b c m : Nat)
   (h1 : Congruent a b m)
   (h2 : Congruent b c m) :
@@ -30,5 +31,20 @@ Statement
     rw [Congruent] at h1 h2
     rw [h2] at h1
     rw [Congruent, h1]
+
+Conclusion "
+## Tue 09:31
+### GitHub Pull Request no. 314
+
+Archimedes: Formalize Euclidean Geometry.
+
+Review by NSL: Please rewrite in coordinate geometry.
+
+Archimedes: Don't corrupt my circles with your algebra.
+
+NSL: Nobody wants to touch your circles.
+
+Security camera footage (09:42): Archimedes exits the hotel spa naked carrying only a compass.
+"
 
 end NumberTheory

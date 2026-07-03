@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.NumberTheory.L03_Transitivity
 
 World "NumberTheory"
 
@@ -42,7 +43,7 @@ Both computations produce the same remainder.
 TheoremDoc NumberTheory.mod_add as "mod_add" in "NumberTheory"
 -- TheoremDoc NumberTheory.mod_mul as "mod_mul" in "NumberTheory"
 
-Statement
+Statement congr_add
   (a b c d m : Nat)
   (ha : Congruent a b m)
   (hb : Congruent c d m) :
@@ -54,5 +55,16 @@ Statement
 
 NewTheorem NumberTheory.mod_add
 NewTactic exact apply rfl «have» simp
+
+Conclusion "
+## Tue 13:20
+### Diary
+
+Aarjav has become increasingly insufferable since hacking my Codeforces solution.
+He now begins every conversation with
+\"Skill issue.\"
+Yesterday I asked him to pass the salt.
+He replied, \"Should've optimized your reaching algorithm.\"
+"
 
 end NumberTheory

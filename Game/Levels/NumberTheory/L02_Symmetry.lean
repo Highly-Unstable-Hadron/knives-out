@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.NumberTheory.L01_Reflexivity
 
 World "NumberTheory"
 
@@ -18,12 +19,24 @@ if `a = b`, then `b = a`.
 Prove that congruence satisfies the same property.
 "
 
-Statement
+Statement congr_symm
   (a b m : Nat)
   (h : Congruent a b m) :
   Congruent b a m := by
     rw [Congruent]
     rw [Congruent] at h
     rw [h]
+
+Conclusion "
+## Mon 16:25
+### Diary
+Sahoo has now spent twelve consecutive hours attempting to prove
+2 + 2 = 4
+in Lean.
+He has refused assistance from everyone.
+NSL has instead printed a T-shirt featuring a photograph of Sahoo staring at the error
+tactic 'rw' failed and distributed it to the entire conference.
+
+Curiously, after lunch, they stopped speaking entirely."
 
 end NumberTheory

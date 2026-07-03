@@ -17,19 +17,7 @@ For example, `2*a + 5*b`, `a + b`, etc are linear combinations of `a` and `b`.
 Prove that if `a ≡ b [MOD m]`, then all linear combinations of `a` and `b` are congruent to each other.
 "
 
-/--
-
-Given two numbers `a` and `b`, a linear combination of `a` and `b` is defined as `x*a + y*b` for some
-`x` and `y`.
-
-For example, `2*a + 5*b`, `a + b`, etc are linear combinations of `a` and `b`.
-
-`congr_LC` states that `a ≡ b [MOD m]`, then all linear combinations of `a` and `b` are congruent
-to each other.
--/
-TheoremDoc NumberTheory.congr_LC as "congr_LC" in "NumberTheory"
-
-Statement congr_LC
+Statement
   (a b m x y x1 y1 : Nat)
   (h : Congruent a b m) :
   Congruent

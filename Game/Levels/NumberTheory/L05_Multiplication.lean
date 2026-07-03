@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.NumberTheory.L04_Addition
 
 World "NumberTheory"
 
@@ -43,7 +44,7 @@ Both computations produce the same remainder.
 -/
 TheoremDoc NumberTheory.mod_mul as "mod_mul" in "NumberTheory"
 
-Statement
+Statement congr_mul
   (a b c d m : Nat)
   (ha : Congruent a b m)
   (hb : Congruent c d m) :

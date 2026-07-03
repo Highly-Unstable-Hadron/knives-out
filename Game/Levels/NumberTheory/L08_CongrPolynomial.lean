@@ -94,4 +94,16 @@ NewTheorem NumberTheory.mod_sum Algebra.sum_extension
 NewDefinition Game.Common.NTDefs.Polynomial
 NewTactic simp_rw «have»
 
+Conclusion "
+## Wed 08:55
+### eBay Purchase History
+
+__Purchased:__
+Antique brass compass
+Industrial-strength mouthwash
+Lock-picking handbook
+48 whiteboard markers
+The mouthwash seller deleted their account twenty minutes later.
+"
+
 end NumberTheory

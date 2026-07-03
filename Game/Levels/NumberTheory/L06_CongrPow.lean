@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.NumberTheory.L05_Multiplication
 
 World "NumberTheory"
 
@@ -74,5 +75,16 @@ Statement congr_pow
 
 NewTheorem NumberTheory.pow_succ
 NewTactic induction
+
+Conclusion "
+## Tue 19:14
+### Diary
+Someone entered my office.
+Nothing was stolen.
+Nothing was damaged.
+My copy of Concrete Mathematics had simply been rotated exactly ninety degrees.
+This is either an exceptionally committed prank,
+or someone is trying to find out how closely I pay attention.
+"
 
 end NumberTheory

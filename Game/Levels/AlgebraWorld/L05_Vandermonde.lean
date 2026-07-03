@@ -1,5 +1,5 @@
 import Game.Metadata
--- import Game.Common.AlgebraDefs
+import Game.Levels.AlgebraWorld.L04_HockeyStick
 
 World "Algebra"
 

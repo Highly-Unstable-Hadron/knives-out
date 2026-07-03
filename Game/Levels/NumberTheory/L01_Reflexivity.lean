@@ -38,12 +38,28 @@ rw [Congruent]
 -/
 DefinitionDoc Game.Common.NTDefs.Congruent as "Congruent" in "NumberTheory"
 
-Statement
+Statement congr_rfl
   (a m : Nat) :
   Congruent a a m := by
     rw [Congruent]
 
 NewDefinition Game.Common.NTDefs.Congruent
 NewTactic rw nth_rewrite change «repeat»
+
+Conclusion "
+## Mon 11:47
+### Codeforces
+__Terence Tao__
+Rating: 3872 → 3719 (-153)
+Reason: Hacked by Aarjav
+
+Comments
+Aarjav:
+skill issue
+Tao: Reported for AI-generated hacks.
+Moderator: Rejected.
+
+Unfortunately, the hack was correct.
+"
 
 end NumberTheory

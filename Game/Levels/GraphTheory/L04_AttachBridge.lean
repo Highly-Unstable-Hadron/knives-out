@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.GraphTheory.L03_EulerCharacteristic
 
 World "GraphTheory"
 

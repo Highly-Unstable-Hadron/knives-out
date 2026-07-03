@@ -1,4 +1,5 @@
 import Game.Metadata
+import Game.Levels.GraphTheory.L05_SplitFace
 
 World "GraphTheory"
 
