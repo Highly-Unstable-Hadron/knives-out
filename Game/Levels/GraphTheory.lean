@@ -11,6 +11,5 @@ Title "Graph Theory"
 
 Introduction
 "
-Every theorem you prove reveals another clue in the murder mystery.
-Work through graph theory from the Handshake Lemma to Euler's theorem.
+.
 "

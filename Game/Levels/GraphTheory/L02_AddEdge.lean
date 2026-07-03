@@ -128,6 +128,24 @@ From: Terence Tao
 To: Turing Award Committee
 
 Thank you so much for this award, I'm deeply honored to...
+
+### Email
+
+From: Euler
+
+To: Gauss
+
+Did you hear the news?  Tao has won the Turing Award, apparently.  I remember a time when the
+entire world had its attention on me, the genius mathematician.  The prodigy.  The mastermind.
+... have I grown too old already?
+
+### Reply
+
+From: Gauss
+
+To: Euler
+
+Yeah no shit
 "
 
 end GraphTheoryGame

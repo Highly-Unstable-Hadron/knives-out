@@ -136,19 +136,29 @@ Conclusion "
 ## Fri 15:41
 ### Codeforces Contest Logs
 
-Aarjav:
+#### Aarjav:
 
-WA
+Successful hack
 
-WA
+Successful hack
+
+Successful hack
+
+AC - solution flagged for AI usage
 
 Hacked another contestant
 
-AC
-
-Hacked another contestant
+#### Vasu:
 
 TLE
+
+TLE
+
+TLE
+
+TLE
+
+WA
 "
 
 end GraphTheoryGame

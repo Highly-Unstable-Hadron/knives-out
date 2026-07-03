@@ -10,5 +10,10 @@ World "Algebra"
 Title "Algebra World"
 
 Introduction "
-hee hee ;)
+## Undated
+### Tao's Diary
+
+Is the future of mathematics in computation?
+
+Whatever the answer, none of my peers really seem to have gotten the hint...
 "
