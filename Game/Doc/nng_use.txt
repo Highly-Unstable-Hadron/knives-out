@@ -1,0 +1,7 @@
+The Tactics.lean file uses documentation written for the Natural Number Game (github.com/leanprover-community/NNG4)
+for some of the tactics but not all, taken from the given github repository.
+
+The documentation adapted from NNG have all been marked "credits: github.com/leanprover-community/NNG4"
+at the top.
+
+Some of the documentation text has changes (e.g. the rw tactic) to better fit the Knives Out game.
