@@ -13,3 +13,9 @@ Every theorem successfully proven reveals a clue to the identity of the murderer
 ![poster for the event](/images/knivesout.png)
 
 _Hell, any of them could have done it_
+
+# Play
+
+Play the game yourself at https://adam.math.hhu.de/#/g/Highly-Unstable-Hadron/knives-out
+
+Start from Number Theory, then Algebra, and finally Graph Theory world (although they are independent problems).
